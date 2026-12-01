@@ -89,415 +89,677 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Artefinalizado de piezas gráficas',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de los procedimientos técnicos para preparar piezas gráficas destinadas a impresión.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
-          texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+          texto: '¿Cuál es la finalidad del artefinalizado?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Definir el público objetivo de la campaña.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'Preparar la pieza para su reproducción en el medio previsto.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Seleccionar el concepto creativo inicial.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Establecer el presupuesto publicitario.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una fotografía en RGB se destinará a impresión en cuatricromía. ¿Qué ajuste corresponde?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Convertirla a escala de grises.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Mantenerla en modo RGB.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Convertirla a color indexado.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Convertirla al modo CMYK.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            '¿Qué efecto puede producir la sobreimpresión de dos objetos de distinto color?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Una mezcla de las tintas superpuestas.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'La eliminación del color del fondo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'La ampliación del área de sangrado.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'La conversión de los objetos en vectores.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            'Un logotipo debe conservar su color sin mezclarse con el fondo. ¿Qué técnica se debe aplicar?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Sobreimpresión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Remuestreo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Reserva.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Troquelado.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'En una prueba impresa aparecen espacios blancos entre dos colores por falta de registro. ¿Qué técnica reduce este defecto?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Barnizado UV.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Conversión a contornos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Enfoque suavizado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reventado o trapping.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto:
+            '¿Qué función cumplen las guías de registro durante la impresión?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Determinar el tamaño de las fuentes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Facilitar la alineación de las separaciones de color.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Definir la textura del papel.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Delimitar las zonas de barniz.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Antes de aplicar el reventado a un texto en Illustrator, ¿qué se debe hacer?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Guardar el texto como fotografía.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cambiar el texto a modo RGB.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Convertir el texto en contornos.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Aplicar un filtro de desenfoque.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Una tarjeta requiere un acabado brillante exclusivamente en el logotipo. ¿Qué tratamiento corresponde?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Barniz UV localizado.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Sangrado perimetral.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Conversión a Color Lab.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Remuestreo de imágenes.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto: '¿Qué debe contener el archivo independiente de reserva UV?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Las fotografías excluidas del barniz.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Los elementos que recibirán el barniz.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Las fuentes de todo el proyecto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Las líneas de doblado del empaque.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            '¿Cómo se configura la muestra destinada a identificar el barniz UV?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Como mezcla de cuatro tintas al 25 %.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Como degradado de colores RGB.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Como muestra de color con transparencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Como tinta plana con un color al 100 %, sin mezclas.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'Un volante tendrá un fondo impreso hasta el borde. ¿Cómo se evita que queden franjas blancas al cortarlo?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
+              texto: 'Extender el fondo hasta el límite del sangrado.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'Reducir el fondo respecto a la línea de corte.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Aumentar el margen interior del texto.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Ubicar el fondo dentro del formato final.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué medida de sangrado es habitual en trabajos impresos sin troquelado?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Entre 15 y 20 mm.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Entre 20 y 25 mm.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Entre 2 y 3 mm.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Entre 30 y 40 mm.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Qué rango de sangrado suele utilizarse en trabajos que requieren troquelado?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Entre 1 y 2 mm.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Entre 5 y 10 mm.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Entre 20 y 30 mm.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Entre 35 y 40 mm.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Qué resolución se propone en el componente como óptima para preparar imágenes de impresión?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto: '300 ppp.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: '<em>72 ppp.</em>',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '96 ppp.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '150 ppp.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Al aumentar la resolución con la opción Remuestrear activada y conservar el tamaño físico, ¿qué puede ocurrir?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Se eliminan las separaciones CMYK.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Se convierten las fuentes en contornos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Se reduce automáticamente el sangrado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Aumenta la cantidad de píxeles del archivo.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué canal del modo Color Lab se trabaja para realzar los detalles mediante enfoque suavizado?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Cian.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Magenta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Luminosidad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Negro.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una pieza debe conservar su tipografía al abrirse en otro equipo. ¿Qué acción se recomienda tras aprobar el texto?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Convertir los textos en contornos.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Cambiar los textos a modo RGB.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Aplicar sangrado a los caracteres.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Modificar el registro de las tintas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto: 'En un empaque, ¿qué función cumple el troquel?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '<em>Determinar la resolución de las fotografías.</em>',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Establecer la mezcla de tintas del fondo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Identificar las zonas de enfoque suavizado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '<em>Definir el patrón de corte de la pieza.</em>',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué formato recomienda el componente para entregar una pieza lista para impresión?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'GIF.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'TXT.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'PDF.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'MP3.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'La imprenta solicita el archivo fuente junto con sus imágenes y tipografías. ¿Qué opción de Illustrator facilita la entrega?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Texto – Crear contornos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Archivo – Empaquetar.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Imagen – Tamaño de imagen.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Buscatrazos – Reventar.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los conceptos del artefinalizado.',
+          mensaje_incorrecto:
+            'Repase los contenidos del artefinalizado para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Continúe aplicando sus conocimientos en la preparación de artes finales.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Repase los contenidos del componente e intente nuevamente.',
     },
   }),
 }
